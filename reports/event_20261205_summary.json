@@ -1,0 +1,83 @@
+{
+  "date": "2026-12-05",
+  "category": "event",
+  "article_count": 353,
+  "source_count": 20,
+  "matched_count": 353,
+  "top_entities": [
+    {
+      "name": "SourceSignal",
+      "count": 308
+    },
+    {
+      "name": "Entertainment",
+      "count": 242
+    },
+    {
+      "name": "EventGeneral",
+      "count": 204
+    },
+    {
+      "name": "Event",
+      "count": 168
+    },
+    {
+      "name": "Performance",
+      "count": 111
+    },
+    {
+      "name": "Exhibition",
+      "count": 99
+    },
+    {
+      "name": "Conference",
+      "count": 47
+    },
+    {
+      "name": "Festival",
+      "count": 46
+    },
+    {
+      "name": "Sports",
+      "count": 27
+    },
+    {
+      "name": "Meetup",
+      "count": 21
+    }
+  ],
+  "sources": {
+    "지역축제365": 1,
+    "세종문화회관 공연": 1,
+    "예술의전당 공연": 34,
+    "국립현대미술관 전시": 1,
+    "인터파크 이벤트": 1,
+    "강서구 문화행사": 1,
+    "서울시 문화행사": 1,
+    "연합뉴스 연예": 40,
+    "Billboard": 20,
+    "연합뉴스 문화": 58,
+    "Smart Meetings": 19,
+    "Pollstar News": 42,
+    "IQ Magazine": 30,
+    "Ticketmaster Blog": 19,
+    "Exhibit City News": 26,
+    "PCMA Convene": 14,
+    "Event Marketer": 12,
+    "IAEE Blog": 14,
+    "UFI Blog": 7,
+    "Skift Meetings": 12
+  },
+  "generated_at": "2026-12-05T06:19:42.312224+00:00",
+  "ontology": {
+    "repo": "EventRadar",
+    "category": "event",
+    "ontology_version": "0.1.0",
+    "event_model_ids": [
+      "event.exhibitor_sponsor_signal",
+      "event.official_event_calendar",
+      "event.ticket_availability",
+      "event.venue_calendar"
+    ]
+  }
+}
